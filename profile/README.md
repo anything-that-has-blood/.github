@@ -1,7 +1,3 @@
-<img src="logo.png" width="96" alt="A small red creature in the shape of a drop">
-
-# Anything that has blood
-
 Things made in [Blood](https://blood-lang.org), a young programming language.
 
 | | |
