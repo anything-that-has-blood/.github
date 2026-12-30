@@ -18,7 +18,7 @@ Games made with it, to play in your browser:
 
 A design tool where you and any AI model work on the same canvas.
 
-<a href="https://github.com/anything-that-has-blood/blooddesign"><img src="https://raw.githubusercontent.com/anything-that-has-blood/blooddesign/main/docs/editor.png" width="640" alt="The editor with two phone screens of a ferry app"></a>
+<a href="https://github.com/anything-that-has-blood/blooddesign"><img src="https://raw.githubusercontent.com/anything-that-has-blood/blooddesign/main/docs/editor.jpg" width="640" alt="The editor with the start page of a travel website, its headline selected"></a>
 
 [Run it on your server](https://github.com/anything-that-has-blood/blooddesign/blob/main/HOSTING.md) · [Source](https://github.com/anything-that-has-blood/blooddesign)
 
@@ -26,13 +26,13 @@ A design tool where you and any AI model work on the same canvas.
 
 A whiteboard for hand-drawn sketches and diagrams, where people and AI agents draw on the same board.
 
-<a href="https://scrawl-board.fly.dev/"><img src="https://raw.githubusercontent.com/anything-that-has-blood/blooddraw/main/docs/board.png" width="640" alt="A plan of an allotment drawn on the whiteboard, with one bed selected"></a>
+<a href="https://blooddraw.fly.dev/"><img src="https://raw.githubusercontent.com/anything-that-has-blood/blooddraw/main/docs/board.png" width="640" alt="A sketch of a pizza app on the whiteboard, with one box selected"></a>
 
-[Draw in your browser](https://scrawl-board.fly.dev/) · [Source](https://github.com/anything-that-has-blood/blooddraw)
+[Draw in your browser](https://blooddraw.fly.dev/) · [Source](https://github.com/anything-that-has-blood/blooddraw)
 
 ## [bloodline](https://github.com/anything-that-has-blood/bloodline)
 
-A small web framework. A handler takes a request and returns a response, and tests call the app directly, without a server.
+A web framework for Blood with typed errors, middleware and background jobs.
 
 ```rust
 priv fn handle(req: bl.Req) -> bl.Resp fails { bl.Fail } {
@@ -42,6 +42,14 @@ priv fn handle(req: bl.Req) -> bl.Resp fails { bl.Fail } {
 ```
 
 [Getting started](https://anything-that-has-blood.github.io/bloodline/start) · [Documentation](https://anything-that-has-blood.github.io/bloodline/) · [Source](https://github.com/anything-that-has-blood/bloodline)
+
+## [bloodicons](https://github.com/anything-that-has-blood/bloodicons)
+
+Line icons for the web, with a solid part that can have its own colour and move.
+
+<a href="https://anything-that-has-blood.github.io/bloodicons/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anything-that-has-blood/bloodicons/main/docs/hero-dark.png"><img src="https://raw.githubusercontent.com/anything-that-has-blood/bloodicons/main/docs/hero.png" width="640" alt="Some of the icons, each with one solid part"></picture></a>
+
+[Browse the icons](https://anything-that-has-blood.github.io/bloodicons/) · [Source](https://github.com/anything-that-has-blood/bloodicons)
 
 ## Status
 
