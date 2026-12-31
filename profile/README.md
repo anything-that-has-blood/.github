@@ -43,6 +43,17 @@ priv fn handle(req: bl.Req) -> bl.Resp fails { bl.Fail } {
 
 [Getting started](https://anything-that-has-blood.github.io/bloodline/start) · [Documentation](https://anything-that-has-blood.github.io/bloodline/) · [Source](https://github.com/anything-that-has-blood/bloodline)
 
+## [bloodrush](https://github.com/anything-that-has-blood/bloodrush)
+
+An HTTP client and load generator for the terminal. Put `load` in front of a request that works, and it becomes a load test.
+
+```sh
+bloodrush POST :8080/users name=Ada age:=36
+bloodrush load -n 2000 -c 50 POST :8080/users name=Ada age:=36
+```
+
+[Quick start](https://anything-that-has-blood.github.io/bloodrush/quick-start) · [Documentation](https://anything-that-has-blood.github.io/bloodrush/installation) · [Source](https://github.com/anything-that-has-blood/bloodrush)
+
 ## [bloodicons](https://github.com/anything-that-has-blood/bloodicons)
 
 Line icons for the web, with a solid part that can have its own colour and move.
