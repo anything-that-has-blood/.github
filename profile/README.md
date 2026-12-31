@@ -18,9 +18,9 @@ Games made with it, to play in your browser:
 
 A design tool where you and any AI model work on the same canvas.
 
-<a href="https://github.com/anything-that-has-blood/blooddesign"><img src="https://raw.githubusercontent.com/anything-that-has-blood/blooddesign/main/docs/editor.jpg" width="640" alt="The editor with the start page of a travel website, its headline selected"></a>
+<a href="https://anything-that-has-blood.github.io/blooddesign/"><img src="https://raw.githubusercontent.com/anything-that-has-blood/blooddesign/main/docs/editor.jpg" width="640" alt="The editor with the start page of a travel website, its headline selected"></a>
 
-[Run it on your server](https://github.com/anything-that-has-blood/blooddesign/blob/main/HOSTING.md) · [Source](https://github.com/anything-that-has-blood/blooddesign)
+[Website](https://anything-that-has-blood.github.io/blooddesign/) · [Run it on your server](https://github.com/anything-that-has-blood/blooddesign/blob/main/HOSTING.md) · [Source](https://github.com/anything-that-has-blood/blooddesign)
 
 ## [blooddraw](https://github.com/anything-that-has-blood/blooddraw)
 
